@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Django
+db.sqlite3
+staticfiles/
+
+# AWS / Local Configs
+task-definition.json
+task-definition-v2.json
+trust-policy.json
+ecr-lifecycle-policy.json
+
+# OS
+.DS_Store
